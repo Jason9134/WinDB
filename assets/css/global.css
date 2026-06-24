@@ -1,0 +1,16 @@
+body{
+    user-select: none;
+    background-image: "/assets/img/bg.jpeg";
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.topbar.items {
+    width: 100px;
+    display: inline-block;
+}
